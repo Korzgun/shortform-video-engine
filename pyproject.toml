@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortform-video-engine"
+version = "0.1.0"
+description = "Voice-first deterministic 9:16 short-form video engine (4K supersampled FFmpeg compositor + zero-overlap timeline lock + pre-publish compliance gate)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+sfve = "shortform_video_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["shortform_video_engine*"]
